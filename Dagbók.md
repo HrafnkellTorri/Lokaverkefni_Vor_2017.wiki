@@ -11,6 +11,10 @@
 ### GSF2A3U
 - Búið til User töflu til að geyma notendur og lykilorð þeirra - Erla
 
+## Miðvikudagur 05.04.2017
+### GSF2C3U
+- ERD map Búið til og database planað
+
 ## Fimtudagur 06.04.2017
 ### VEF2A3U + FOR2C3U
 Server Config tilbúið. Talað við Randalín og Geir og hún ætlar að opna port 3306 í skólanum svo hægt sé að vinna áfram í verkefninu.
