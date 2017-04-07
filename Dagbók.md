@@ -22,3 +22,13 @@
 ### FOR2C3U
 - Gesta takki búinn til þar sem database tenging virkar ekki í skólanum, svo hægt sé að opna leikinn án þess að skrá sig inn, læra á timer() - Hrafnkell
 - Sign Up form búið til, með fullt af textboxum og comboboxum - Erla
+
+## Föstudagur 07.04.2017
+### GSF2A3U
+- Klára að skipuleggja allar töflur, hvað á að vera í þeim og fleira (ERD MAP) - Erla og Hrafnkell
+
+### VEF2A3U
+- Haldið áfram að breyta og bæta útlit á vefsíðu
+
+### Annað
+- Reyndum að ná að tengjast serverinum í skólanum en eldveggur stoppar tengingu. Breytt verður verkefni svo það sé hægt að halda áfram vinnslu í skóla án database tengingu við Forritunina.
