@@ -38,4 +38,5 @@
 
 ## Þriðjudagur 25.04.2017
 ### GSF2A3U + VEF2A3U
-- Klárað ER og ERD map, síðan settum við gagnagrunnin upp á server
+- Klárað ER og ERD map - Erla og Hrafnkell
+- Sett gagnagrunn upp á server - Erla
