@@ -32,3 +32,6 @@
 
 ### Annað
 - Reyndum að ná að tengjast serverinum í skólanum en eldveggur stoppar tengingu. Breytt verður verkefni svo það sé hægt að halda áfram vinnslu í skóla án database tengingu við Forritunina.
+
+## Páskafrí
+- Ekki komumst við yfir mikið í páskafríinu. Það var reynt að brjótast inn á serverinn okkar svo við þurftum að skipta um Digital Ocean droplet. Lærðum að gera iso backup af server í gegnum ssh með hjálp Digital Ocean support. 
