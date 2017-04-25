@@ -35,3 +35,7 @@
 
 ## Páskafrí
 - Ekki komumst við yfir mikið í páskafríinu. Það var reynt að brjótast inn á serverinn okkar svo við þurftum að skipta um Digital Ocean droplet. Lærðum að gera iso backup af server í gegnum ssh með hjálp Digital Ocean support. 
+
+## Þriðjudagur 25.04.2017
+### GSF2A3U + VEF2A3U
+- Klárað ER og ERD map, síðan settum við gagnagrunnin upp á server
