@@ -40,3 +40,5 @@
 ### GSF2A3U + VEF2A3U
 - Klárað ER og ERD map - Erla og Hrafnkell
 - Sett gagnagrunn upp á server - Erla
+### FOR2C3U
+- Hrafnkell Vann í leik #1 og erla vann í leik #2
