@@ -45,5 +45,8 @@
 
 ## Miðvikudagur 26.04.2017
 ### GSF2A3U + VEF2A3U
--Erla Setti upp Database
--Hrafnkell Gerði PHP birtingu á síðunni fyrir database
+- Erla Setti upp Database
+- Hrafnkell Gerði PHP birtingu á síðunni fyrir database
+### FOR2A3U
+- Klárað leik #2 Erla
+- Unnið í leik #1 og lagað villur frá merge Hrafnkell
