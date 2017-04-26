@@ -42,3 +42,8 @@
 - Sett gagnagrunn upp á server - Erla
 ### FOR2C3U
 - Hrafnkell Vann í leik #1 og erla vann í leik #2
+
+## Miðvikudagur 26.04.2017
+### GSF2A3U + VEF2A3U
+-Erla Setti upp Database
+-Hrafnkell Gerði PHP birtingu á síðunni fyrir database
