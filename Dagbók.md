@@ -37,16 +37,41 @@
 - Ekki komumst við yfir mikið í páskafríinu. Það var reynt að brjótast inn á serverinn okkar svo við þurftum að skipta um Digital Ocean droplet. Lærðum að gera iso backup af server í gegnum ssh með hjálp Digital Ocean support. 
 
 ## Þriðjudagur 25.04.2017
+
 ### GSF2A3U + VEF2A3U
 - Klárað ER og ERD map - Erla og Hrafnkell
 - Sett gagnagrunn upp á server - Erla
+
 ### FOR2C3U
-- Hrafnkell Vann í leik #1 og erla vann í leik #2
+- Haldið áfram með leik #2 - Hrafnkell
+- Haldið áfram með leik #1 - Erla
 
 ## Miðvikudagur 26.04.2017
+
 ### GSF2A3U + VEF2A3U
-- Erla Setti upp Database
-- Hrafnkell Gerði PHP birtingu á síðunni fyrir database
+- Sett upp Database - Erla
+- PHP birting á síðunni fyrir database - Hrafnkell
+
 ### FOR2A3U
-- Klárað leik #2 Erla
-- Unnið í leik #1 og lagað villur frá merge Hrafnkell
+- Klárað leik #2 - Erla
+- Unnið í leik #1 og lagað villur frá merge - Hrafnkell
+
+## Fimmtudagur 27.04.2017
+
+### FOR2C3U
+- Byrjað á leik #3 - Hrafnkell
+- Búið til pixel art fyrir leik #3 - Erla
+
+## GSF2A3U + FOR2C3U
+- Búið til tunnel til að getað tengst database á öruggan hátt - Erla (virkar bara þegar putty er opið)
+
+### VEF2A3U
+- Lagfært kóða + unnið í útliti - Erla
+
+## Föstudagur 28.04.2017
+
+### FOR2A3U
+- Haldið áfram með leik#3 - Hrafnkell
+
+### VEF2A3U
+- Unnið í útliti vefsíðu
