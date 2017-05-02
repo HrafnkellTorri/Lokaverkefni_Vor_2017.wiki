@@ -86,4 +86,4 @@
 - Lagfæringar + css - Hrafnkell
 
 ### GSF2A3U
-- Búið til skipun sem virkar í gegnum forritið þannig að hægt sé að bæta við nýjum notendum 
+- Búið til skipun sem virkar í gegnum forritið þannig að hægt sé að bæta við nýjum notendum - Erla
