@@ -70,8 +70,20 @@
 
 ## Föstudagur 28.04.2017
 
-### FOR2A3U
-- Haldið áfram með leik#3 - Hrafnkell
+### FOR2C3U
+- Haldið áfram með leik #3 - Hrafnkell
 
 ### VEF2A3U
 - Unnið í útliti vefsíðu - Erla
+
+## Þriðjudagur 02.05.2017
+
+### FOR2C3U
+- Klárað SignUp - Erla
+- Klárað leik #3 + comment - Hrafnkell
+
+### VEF2A3U
+- Lagfæringar + css - Hrafnkell
+
+### GSF2A3U
+- Búið til skipun sem virkar í gegnum forritið þannig að hægt sé að bæta við nýjum notendum 
