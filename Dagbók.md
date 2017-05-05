@@ -87,3 +87,27 @@
 
 ### GSF2A3U
 - Búið til skipun sem virkar í gegnum forritið þannig að hægt sé að bæta við nýjum notendum - Erla
+
+## Miðvikudagur og Fimtudagur 02.03.2017 - 02.04.2017
+
+### FOR2C3U
+- Erla Kláraði Database tengingar í þessari viku
+- Hrafnkell Lagaði Leik #3 villug
+
+### VEF2A3U
+- Lagfæringar + css nánast klárað - Erla
+- Leaderboards loksins virka - Hrafnkell
+
+### GSF2A3U
+- Hreinsað notendur og yfirfarið - Erla og Hrafnkell
+
+## Föstudagur 02.05.2017
+
+### FOR2C3U
+- Erla Commentaði og lagaði stíl
+- Hrafnkell leitaði af villum í leikjum og Sql skipunum
+
+### VEF2A3U
+- Erla lagaði path á síðu og planaði photo gallery fyrir síðunna
+- Hrafnkell Reyndi að laga error frá mini3 og leaderboard error.
+
