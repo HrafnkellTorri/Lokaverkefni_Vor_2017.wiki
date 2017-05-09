@@ -88,7 +88,7 @@
 ### GSF2A3U
 - Búið til skipun sem virkar í gegnum forritið þannig að hægt sé að bæta við nýjum notendum - Erla
 
-## Miðvikudagur og Fimtudagur 02.03.2017 - 02.04.2017
+## Miðvikudagur og Fimtudagur 03.05.2017 - 04.05.2017
 
 ### FOR2C3U
 - Erla Kláraði Database tengingar í þessari viku
@@ -101,13 +101,24 @@
 ### GSF2A3U
 - Hreinsað notendur og yfirfarið - Erla og Hrafnkell
 
-## Föstudagur 02.05.2017
+## Föstudagur 05.05.2017
 
 ### FOR2C3U
 - Erla Commentaði og lagaði stíl
 - Hrafnkell leitaði af villum í leikjum og Sql skipunum
 
 ### VEF2A3U
-- Erla lagaði path á síðu og planaði photo gallery fyrir síðunna
+- Erla lagaði path á síðu og planaði photo gallery fyrir síðuna
 - Hrafnkell Reyndi að laga error frá mini3 og leaderboard error.
 
+## Helgin 06.05.2017 - 07.05.2017
+
+### FOR2C3U
+- Klárað allt saman, klasasafnið látið virka fullkomlega og allta annað fínpússað. Allt testað og athugað hvort allt saman virki - Erla og Hrafnkell
+
+### VEF2A3U
+- Lagfært síðuna aðeins, klárað gallery - Erla
+- Bætt við útlit og lagað til í möppum - Hrafnkell
+
+### GSF2A3U
+- Búið til business rules - Hrafnkell
